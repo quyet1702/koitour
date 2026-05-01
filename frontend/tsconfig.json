@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    /* Base Options: Thiết lập cơ bản cho môi trường hiện đại */
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+
+    /* JSX: Hỗ trợ React 17+ (không cần import React từ 'react') */
+    "jsx": "react-jsx",
+
+    /* Strict Type-Checking: Bật kiểm tra kiểu nghiêm ngặt để code an toàn hơn */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+
+    /* Interoperability & Build: Tương thích module và xuất file */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Output / Input: Thư mục gốc và thư mục build */
+    "outDir": "./dist",
+    "rootDir": ".",
+
+    /* Path Aliases (Tuỳ chọn): Giúp import ngắn gọn hơn, VD: import api from '@shared/api' */
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["shared/*"],
+      "@server/*": ["server/*"],
+      "@src/*": ["src/*"]
+    }
+  },
+  "include": [
+    "server/**/*",
+    "src/**/*",
+    "shared/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "public"
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" fill="none">
+  <defs>
+    <linearGradient id="g" x1="90" y1="80" x2="770" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F3FAFB"/>
+      <stop offset="0.55" stop-color="#E8F4F5"/>
+      <stop offset="1" stop-color="#D7ECEE"/>
+    </linearGradient>
+    <linearGradient id="t" x1="120" y1="120" x2="780" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C575C" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2C575C" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="soft" x="-30" y="-30" width="960" height="600" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b"/>
+      <feOffset dy="8" result="o"/>
+      <feColorMatrix in="o" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.14 0" result="s"/>
+      <feBlend in="SourceGraphic" in2="s" mode="normal"/>
+    </filter>
+  </defs>
+  <g filter="url(#soft)">
+    <path
+      d="M188 392c-62 0-112-41-112-92 0-44 38-81 90-90 7-66 74-118 162-118 72 0 133 35 153 85 12-3 25-5 38-5 66 0 120 40 126 92 59 8 104 49 104 98 0 55-56 100-126 100H188Z"
+      fill="url(#g)"
+    />
+    <path
+      d="M194 392c-58 0-104-38-104-84 0-41 36-75 86-83 8-63 70-113 153-113 67 0 124 33 143 80 12-3 24-4 37-4 62 0 112 37 118 85 56 7 98 45 98 91 0 50-52 91-117 91H194Z"
+      fill="url(#t)"
+    />
+  </g>
+  <path
+    d="M225 386c-49 0-88-31-88-70 0-34 30-63 73-69 6-51 58-91 126-91 56 0 104 26 120 65 10-2 20-3 30-3 51 0 92 31 97 70 46 6 81 38 81 76 0 41-42 75-95 75H225Z"
+    fill="#FFFFFF"
+    opacity="0.42"
+  />
+</svg>
+

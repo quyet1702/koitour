@@ -1,0 +1,41 @@
+{
+  "name": "lightweight-ssr-app",
+  "version": "1.0.0",
+  "description": "Lightweight React SSR with Express",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:client": "esbuild src/client.tsx --bundle --sourcemap --outdir=public/dist --format=esm --splitting --chunk-names=chunks/[name]-[hash] --watch",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "esbuild src/client.tsx --bundle --minify --sourcemap --outdir=public/dist --format=esm --splitting --chunk-names=chunks/[name]-[hash]",
+    "build:server": "esbuild server/index.ts --bundle --platform=node --format=esm --packages=external --sourcemap --outdir=dist/server",
+    "start": "NODE_ENV=production node --experimental-specifier-resolution=node dist/server/index.js",
+    "test": "node --test --import tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "devalue": "^5.7.1",
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.7.5",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.0",
+    "@types/uuid": "^9.0.8",
+    "concurrently": "^8.2.2",
+    "esbuild": "^0.20.2",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

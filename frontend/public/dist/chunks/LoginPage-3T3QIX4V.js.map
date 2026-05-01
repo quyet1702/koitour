@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../src/pages/LoginPage.tsx"],
+  "sourcesContent": ["import React, { useState } from 'react';\n\n// \u0110\u1ECBnh ngh\u0129a InitialData ri\u00EAng cho trang Login\nexport interface LoginInitialData {\n  lastUpdated: string;\n}\n\ninterface Props {\n  initialData: LoginInitialData;\n}\n\nexport const LoginPage: React.FC<Props> = ({ initialData }) => {\n  const [data, setData] = useState<LoginInitialData>(initialData);\n  const [isRefreshing, setIsRefreshing] = useState(false);\n\n  // H\u00E0m refresh data \u1EDF Client\n  const handleRefresh = () => {\n    setIsRefreshing(true);\n  };\n\n  return (\n    <div style={{ fontFamily: 'sans-serif' }}>\n      <h1>Trang \u0110\u0103ng Nh\u1EADp</h1>\n\n    </div>\n  );\n};"],
+  "mappings": "sDAAA,IAAAA,EAAgC,SAsB1BC,EAAA,SAXOC,EAA6B,CAAC,CAAE,YAAAC,CAAY,IAAM,CAC7D,GAAM,CAACC,EAAMC,CAAO,KAAI,YAA2BF,CAAW,EACxD,CAACG,EAAcC,CAAe,KAAI,YAAS,EAAK,EAGhDC,EAAgB,IAAM,CAC1BD,EAAgB,EAAI,CACtB,EAEA,SACE,OAAC,OAAI,MAAO,CAAE,WAAY,YAAa,EACrC,mBAAC,MAAG,0CAAe,EAErB,CAEJ",
+  "names": ["import_react", "import_jsx_runtime", "LoginPage", "initialData", "data", "setData", "isRefreshing", "setIsRefreshing", "handleRefresh"]
+}

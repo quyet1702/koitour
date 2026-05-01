@@ -1,0 +1,7 @@
+.trae/
+backend/vendor
+backend/.trae/
+backend/.env
+frontend/node_modules
+frontend/.trae/
+frontend/.env
